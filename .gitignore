@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+.next/
+*.log
+*.pem
+*.key
+private-data/
+notion-exports/
+.DS_Store
+Thumbs.db
